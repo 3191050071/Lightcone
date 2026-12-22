@@ -1,0 +1,29 @@
+Random observer rays against affine Hamiltonian flow: 240
+max direction 9.0588e-10 rad, max time 4.6813e-09 M, reference max |H| 1.2815e-09
+Four arrivals at a=+0.00
+  T= 110.592930592 M  angular delta=5.485e-15 rad  time delta=9.261e-10 M
+  T= 114.519662053 M  angular delta=2.721e-14 rad  time delta=1.371e-09 M
+  T= 148.014669746 M  angular delta=1.032e-12 rad  time delta=1.883e-09 M
+  T= 150.054324782 M  angular delta=2.968e-12 rad  time delta=2.287e-09 M
+Four arrivals at a=+0.32
+  T= 110.742376239 M  angular delta=7.875e-15 rad  time delta=9.571e-10 M
+  T= 114.295446254 M  angular delta=1.711e-14 rad  time delta=1.634e-09 M
+  T= 146.063780950 M  angular delta=8.853e-13 rad  time delta=2.087e-09 M
+  T= 151.609793696 M  angular delta=4.898e-12 rad  time delta=2.076e-09 M
+Four arrivals at a=+0.72
+  T= 110.935126106 M  angular delta=5.604e-15 rad  time delta=1.562e-09 M
+  T= 114.039988118 M  angular delta=2.315e-14 rad  time delta=1.91e-09 M
+  T= 140.801110119 M  angular delta=1.239e-13 rad  time delta=2.371e-09 M
+  T= 155.714486509 M  angular delta=4.72e-12 rad  time delta=1.789e-09 M
+Four arrivals at a=+0.92
+  T= 111.032884712 M  angular delta=1.415e-14 rad  time delta=1.251e-09 M
+  T= 113.923867172 M  angular delta=8.001e-15 rad  time delta=1.963e-09 M
+  T= 137.919006180 M  angular delta=5.298e-14 rad  time delta=2.342e-09 M
+  T= 155.278846041 M  angular delta=3.358e-13 rad  time delta=2.11e-09 M
+Four arrivals at a=-0.72
+  T= 110.278805784 M  angular delta=1.55e-14 rad  time delta=1.307e-09 M
+  T= 115.080951888 M  angular delta=1.462e-14 rad  time delta=1.417e-09 M
+  T= 139.564453754 M  angular delta=9.952e-14 rad  time delta=2.314e-09 M
+  T= 157.990279397 M  angular delta=2.377e-12 rad  time delta=1.664e-09 M
+20 multiple images: max direction 4.8984e-12 rad, max time 2.3712e-09 M. Total disagreements: 0 / 260
+HAMILTON_OK

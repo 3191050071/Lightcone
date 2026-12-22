@@ -1,0 +1,16 @@
+Default: delta=1.665972762 s tA=3.332069262 tB=1.666096500
+aspect 0.5625 x 0.52  max image radius 264.0,271.7 px  hidden 0  max delta 2.722646 s
+aspect 0.5625 x 1.00  max image radius 254.6,278.9 px  hidden 0  max delta 4.938220 s
+aspect 0.5625 x 1.24  max image radius 249.2,281.7 px  hidden 0  max delta 5.996936 s
+aspect 1.0000 x 0.52  max image radius 279.4,270.9 px  hidden 0  max delta 3.374090 s
+aspect 1.0000 x 1.00  max image radius 285.3,279.1 px  hidden 0  max delta 6.058308 s
+aspect 1.0000 x 1.24  max image radius 287.2,281.7 px  hidden 0  max delta 7.309389 s
+aspect 1.7778 x 0.52  max image radius 298.3,265.6 px  hidden 0  max delta 4.063409 s
+aspect 1.7778 x 1.00  max image radius 337.4,277.3 px  hidden 0  max delta 7.225472 s
+aspect 1.7778 x 1.24  max image radius 351.6,278.6 px  hidden 0  max delta 8.654106 s
+aspect 2.3500 x 0.52  max image radius 298.3,258.2 px  hidden 0  max delta 3.891532 s
+aspect 2.3500 x 1.00  max image radius 355.6,275.9 px  hidden 0  max delta 6.917445 s
+aspect 2.3500 x 1.24  max image radius 374.2,275.8 px  hidden 0  max delta 8.298184 s
+Attempts 840 failed 0 out of bounds 0. Worst probe offset 3.987e-09. Mean 2.153 ms. Slowest 174.009 ms
+Paused reset on 0.5 s movie: phase 0.350000000 s, OK
+TIME_OK

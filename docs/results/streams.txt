@@ -1,0 +1,6 @@
+.mp3 44100 Hz 6.048435 s -> 12.829502 s  max seek error 5.127e-11 s
+.m4a 48000 Hz 5.525333 s -> 11.871620 s  max seek error 4.69e-11 s
+.wav 96000 Hz 3.450000 s -> 7.938995 s  max seek error 2.948e-11 s
+.wav 48000 Hz 24.000000 s -> 42.468917 s  max seek error 1.986e-10 s
+496320 stereo samples, waveOut mixer max error vs source (16-bit code) 1
+Muted while held. AUDIO_OK

@@ -1,0 +1,49 @@
+a=0.000, table 42.78ms
+4 solutions, 1.71 ms
+[+0.513531,+0.239648] t=110.592931 (0.0000s), loops=0.469 error 7.9e-11rad d=1.45 area -1
+[-0.375919,-0.175429] t=114.519662 (1.8441s), loops=0.531 error 9.8e-16rad d=0.795 area 0.46
+[+0.209699,+0.097859] t=148.014670 (17.5743s), loops=1.469 error 4e-13rad d=0.00119 area -0.0003
+[-0.209618,-0.097822] t=150.054325 (18.5321s), loops=1.531 error 6.6e-13rad d=0.000802 area 0.0002
+45 sources, min found 4, total 180, avg solve 2.073ms, max offset=0.6027 time diff=40.566 max miss 8.41e-10rad
+a=0.300, table 46.30ms
+5 solutions, 2.32 ms
+[+0.512744,+0.261569] t=110.732892 (0.0000s), loops=0.469 error 1.8e-10rad d=1.27 area -1.1
+[-0.353145,-0.194953] t=114.308967 (1.6794s), loops=0.531 error 2.7e-11rad d=0.951 area 0.53
+[-0.203014,+0.021807] t=146.309878 (16.7079s), loops=1.526 error 1e-12rad d=0.00201 area -0.00013
+[+0.252658,-0.043070] t=151.402154 (19.0994s), loops=1.475 error 9.5e-13rad d=0.000569 area 9e-05
+[-0.203313,-0.012100] t=175.068272 (30.2136s), loops=2.526 error 3.1e-12rad d=8.34e-06 area -2.9e-07
+45 sources, min found 4, total 180, avg solve 2.215ms, max offset=0.6106 time diff=43.812 max miss 8.47e-10rad
+a=0.720, table 50.66ms
+8 solutions, 4.31 ms
+[+0.505492,+0.298777] t=110.935126 (0.0000s), loops=0.469 error 1.2e-12rad d=1.09 area -1.2
+[-0.316024,-0.228316] t=114.039988 (1.4581s), loops=0.531 error 1.1e-15rad d=1.31 area 0.65
+[-0.158008,-0.025388] t=140.801110 (14.0259s), loops=1.524 error 1.7e-13rad d=0.0116 area -0.00017
+[+0.290002,+0.006597] t=155.714487 (21.0296s), loops=1.474 error 1.3e-12rad d=0.000246 area 2.5e-05
+[-0.156304,+0.024382] t=162.664176 (24.2934s), loops=2.507 error 2.7e-12rad d=0.000269 area 4.4e-06
+[-0.090982,+0.167047] t=163.309467 (24.5965s), loops=2.232 error 7e-12rad d=0.000164 area -3.4e-06
+[-0.056417,-0.195486] t=165.593005 (25.6689s), loops=2.211 error 2.3e-12rad d=8.91e-05 area -1.4e-06
+[-0.157022,+0.014578] t=184.720006 (34.6514s), loops=3.509 error 1.9e-10rad d=6.07e-06 area -1.7e-07
+45 sources, min found 4, total 180, avg solve 3.778ms, max offset=0.6210 time diff=48.597 max miss 8.15e-10rad
+a=-0.850, table 50.12ms
+8 solutions, 5.11 ms
+[+0.505217,+0.193144] t=110.225860 (0.0000s), loops=0.469 error 7.8e-13rad d=2.78 area -0.88
+[-0.431746,-0.133592] t=115.190090 (2.3313s), loops=0.531 error 6.5e-13rad d=0.525 area 0.33
+[+0.136228,-0.059963] t=137.862287 (12.9788s), loops=1.446 error 1.5e-11rad d=0.0303 area -0.00037
+[+0.137248,-0.027739] t=157.068990 (21.9989s), loops=2.445 error 9.5e-13rad d=0.00169 area 2.7e-05
+[-0.296307,+0.042017] t=159.362052 (23.0757s), loops=1.532 error 2.1e-12rad d=0.000126 area 1.3e-05
+[-0.026212,+0.225907] t=161.949158 (24.2907s), loops=1.930 error 1e-12rad d=0.000152 area -4e-06
+[-0.039328,-0.228524] t=164.758603 (25.6101s), loops=1.992 error 1.1e-12rad d=8.51e-05 area -1.8e-06
+[+0.131963,-0.059440] t=176.532614 (31.1395s), loops=3.359 error 2.5e-10rad d=8.35e-05 area -5e-07
+45 sources, min found 4, total 180, avg solve 5.392ms, max offset=0.6194 time diff=47.690 max miss 8.41e-10rad
+a=0.980, table 54.98ms
+8 solutions, 20.48 ms
+[+0.495549,+0.326272] t=111.062256 (0.0000s), loops=0.469 error 6.6e-13rad d=1.02 area -1.2
+[-0.288319,-0.253301] t=113.890699 (1.3283s), loops=0.530 error 7.2e-14rad d=1.89 area 0.73
+[-0.110471,-0.084499] t=137.080322 (12.2188s), loops=1.446 error 2.5e-12rad d=0.0864 area -0.00035
+[-0.111398,-0.011342] t=152.496245 (19.4586s), loops=2.510 error 8.5e-11rad d=0.0292 area -5.9e-05
+[-0.099515,+0.095171] t=153.118317 (19.7507s), loops=2.263 error 3.9e-10rad d=0.0151 area 2.5e-05
+[-0.096951,-0.103111] t=153.507091 (19.9333s), loops=2.248 error 2.7e-13rad d=0.0126 area 2e-05
+[+0.308275,+0.028500] t=158.307700 (22.1878s), loops=1.475 error 9.6e-13rad d=0.000156 area 1.7e-05
+[+0.046477,+0.227769] t=161.366364 (23.6242s), loops=1.888 error 3e-10rad d=0.000197 area -3.9e-06
+45 sources, min found 4, total 180, avg solve 24.459ms, max offset=0.6267 time diff=42.481 max miss 8.06e-10rad
+Result PASS

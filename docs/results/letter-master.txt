@@ -1,0 +1,10 @@
+Frames 2700 duration 45.0 read rc 0
+000-005 s   avg 47.2   delta p50 0.46  p99 1.12  max 1.26 @ 0.683 s
+005-014 s   avg 49.1   delta p50 0.42  p99 0.54  max 0.55 @ 13.767 s
+014-021 s   avg 43.1   delta p50 0.75  p99 1.66  max 1.69 @ 20.850 s
+021-024 s   avg 32.7   delta p50 1.82  p99 2.02  max 2.03 @ 22.517 s
+024-032 s   avg 28.6   delta p50 1.02  p99 1.77  max 1.81 @ 25.867 s
+032-036 s   avg 23.9   delta p50 0.37  p99 0.46  max 0.47 @ 34.467 s
+036-042 s   avg 20.8   delta p50 0.38  p99 0.54  max 0.57 @ 41.867 s
+042-045 s   avg 13.5   delta p50 0.45  p99 3.97  max 4.30 @ 43.117 s
+MOVIE_OK

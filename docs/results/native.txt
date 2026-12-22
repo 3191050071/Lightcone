@@ -1,0 +1,52 @@
+OK Borderless swap-chain resize
+OK Restore original window size
+OK Arbitrary client dimensions
+OK Capture camera motion
+OK Preview start
+OK Preview stop
+OK Start MP4 export on worker
+OK Interact while exporting
+OK MP4 file finalized
+MOVIE <project>\out\captures\Lightcone-20261222-161251-875.mp4
+OK CSV path data
+OK Native CSV shortcut
+OK Critical slider to one part in 10^10
+OK Single-ray probe stays under dragged cursor
+OK Diagram pan
+OK WIC still export to Unicode name
+OK Drop local PNG using WM_DROPFILES
+OK Lens slider at nonintegral scale
+OK Import exported MP4 via shell drop
+OK Time probe on imported film
+OK GPU view position inverse selection
+OK Freeze time
+OK Switch back to reference clock
+OK Restore cached clip
+OK Restore layout after high resolution capture
+OK Microscope reaches 10^-100 offset
+OK High spin remapping
+OK Jump to the horizon r=2
+OK Doppler shift of reference signal
+OK Reference tone
+OK Release reference tone
+OK Two hemispheres
+OK Look back
+OK Skip to r=1
+OK Free-faller proper time
+OK Stop before singularity
+OK Restart descent
+OK Play the original transmission
+OK Seek by emitter waveform
+OK Turn mid-shot
+OK Rejoin original camera path
+OK Step while paused
+OK Replay just before crossing
+OK Seek by receiver time on end card
+OK Close the screening
+OK Drop and decode a mono 44.1 kHz WAV
+OK Export the received soundtrack and 1080p picture
+LETTER <project>\out\captures\Lightcone-20261222-161254-450-Return.mp4
+OK Letter output survives leaving the mode
+OK Cancel leaves no partial file
+OK GPU still active
+NATIVE_OK

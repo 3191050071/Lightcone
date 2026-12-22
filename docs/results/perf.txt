@@ -1,0 +1,12 @@
+GPU: NVIDIA GeForce RTX 3060 Laptop GPU. Off-screen, vsync off, UI on. Timed in blocks of 12 with an explicit GPU fence.
+Mode 1  quality 1  1920x1080  traced 1920x1080  5.65 ms/frame  176.9 fps  worst block 6.02 ms/frame
+Mode 2  quality 1  1920x1080  traced 895x1080  3.15 ms/frame  317.2 fps  worst block 3.25 ms/frame
+Mode 3  quality 1  1920x1080  traced 895x1080  2.95 ms/frame  339.3 fps  worst block 3.06 ms/frame
+Mode 4  quality 1  1920x1080  traced 1920x1080  3.13 ms/frame  319.8 fps  worst block 3.42 ms/frame
+Mode 5  quality 1  1920x1080  traced 1315x1080  4.49 ms/frame  222.7 fps  worst block 4.66 ms/frame
+Mode 6  quality 1  1920x1080  traced 528x1080  2.91 ms/frame  343.2 fps  worst block 3.73 ms/frame
+Mode 7  quality 1  1920x1080  traced 1920x1080  3.60 ms/frame  277.7 fps  worst block 3.75 ms/frame
+Mode 1  quality 0  2560x1440  traced 1286x723  2.72 ms/frame  368.3 fps  worst block 2.90 ms/frame
+Mode 1  quality 1  2560x1440  traced 2117x1191  6.43 ms/frame  155.5 fps  worst block 6.51 ms/frame
+Mode 1  quality 2  2560x1440  traced 2560x1440  21.21 ms/frame  47.2 fps  worst block 22.60 ms/frame
+PERF_OK

@@ -1,0 +1,9 @@
+/out/
+/qa/
+/release/
+/captures/
+__pycache__/
+*.pyc
+.venv/
+/tmp/
+/output/

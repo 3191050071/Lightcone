@@ -1,0 +1,32 @@
+GPU NVIDIA GeForce RTX 3060 Laptop GPU 1440x810
+OK Rendered nonuniform HDR scene through the actual swap chain
+OK Open instrument controls
+OK Close instrument controls
+OK Pixel selection
+OK Critical pair diverges
+OK Four retarded image paths
+OK Source hit within angular tolerance
+OK Source hit within angular tolerance
+OK Source hit within angular tolerance
+OK Source hit within angular tolerance
+OK Isolate one image
+OK Change spin and solve
+OK Change mass
+OK Sky comparison
+OK Time projection and two retarded samples
+OK Change time scale at constant sample A
+OK Scrub paused clip
+OK Inverse source picking
+OK Unwrap the near-critical sky and recover Schwarzschild scaling
+OK Spin changes the recurrent sky
+OK Near-critical arrival-time contours
+OK Model guide
+OK Free-fall horizon
+OK Redshift of uplink
+OK Render the 24 second transmission at a retarded time
+OK Restore camera
+OK Save two shot poses with thumbnails
+OK Preview a shot
+OK Stop preview and restore the editor
+OK GPU active
+LIGHTCONE_OK

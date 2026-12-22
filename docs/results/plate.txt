@@ -1,0 +1,22 @@
+spin=0.000000 field update 30.4 ms
+  p=6.00 worst=2.483553e-06 rad
+  p=37.01 worst=9.627609e-06 rad
+  p=93.60 worst=2.262226e-05 rad
+spin=0.460000 field update 28.1 ms
+  p=6.00 worst=6.272977e-06 rad
+  p=37.01 worst=2.33063e-05 rad
+  p=93.60 worst=4.149453e-05 rad
+spin=0.720000 field update 29.5 ms
+  p=6.00 worst=8.617566e-06 rad
+  p=37.01 worst=2.772705e-05 rad
+  p=93.60 worst=6.644229e-05 rad
+spin=0.960000 field update 29.1 ms
+  p=6.00 worst=3.64007e-05 rad
+  p=37.01 worst=0.0001341824 rad
+  p=93.60 worst=0.0003659165 rad
+spin=-0.720000 field update 28.3 ms
+  p=6.00 worst=8.942681e-06 rad
+  p=37.01 worst=3.214149e-05 rad
+  p=93.60 worst=5.273175e-05 rad
+15795 rays, GPU vs quadrature p50 5.12786e-06 rad, p99 0.000109661 rad, max 0.000365917 rad, max time 0.000848247 M
+PLATE_OK

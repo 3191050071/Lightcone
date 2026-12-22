@@ -1,0 +1,2 @@
+Rendered 120 of 120 frames in 2.947s at 1920x1080, audio=0
+ENCODE_OK

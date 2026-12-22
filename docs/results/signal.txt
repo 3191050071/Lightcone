@@ -1,0 +1,9 @@
+r start 6.9525248102 M, emitted 24.00000000 s, received 42.468916786 s, total 45.000 s, elapsed 0.305 s
+Horizon 35.998115039 s after first sample (21.287457213 s on ship), 2.712542787 s left from transmitter, 6.470801747 s left to hear
+Maximum rate error (central difference) 7.5106e-09
+Input   8000 Hz  440 Hz x4s -> 9.0058518 s. Rising edges 1760  max phase error 3.39e-05 cycles  channel sum 0
+Input  44100 Hz  440 Hz x4s -> 9.0058518 s. Rising edges 1760  max phase error 1.16e-05 cycles  channel sum 0
+Input  48000 Hz  440 Hz x4s -> 9.0058518 s. Rising edges 1760  max phase error 1.27e-05 cycles  channel sum 0
+Input  96000 Hz  440 Hz x4s -> 9.0058518 s. Rising edges 1760  max phase error 6.49e-06 cycles  channel sum 0
+Input 192000 Hz  440 Hz x4s -> 9.0058518 s. Rising edges 1760  max phase error 5.93e-06 cycles  channel sum 0
+SIGNAL_OK

@@ -1,0 +1,88 @@
+a= 0.00 dir= 0 d=  6.00 phases=  2.59512357 t_BL=  184.793413530 min_r=3.002389103 display_err=6.43e-06 rad
+a= 0.00 dir= 0 d=  7.25 phases=  3.05320764 t_BL=  199.749124825 min_r=3.000566087 display_err=1.58e-06 rad
+a= 0.00 dir= 0 d=  8.50 phases=  3.51129234 t_BL=  214.704852513 min_r=3.000134215 display_err=5.51e-07 rad
+a= 0.00 dir= 0 d= 14.00 phases=  5.52686523 t_BL=  280.510059531 min_r=3.000000239 display_err=5.95e-07 rad
+a= 0.00 dir= 0 d= 21.30 phases=  8.20208017 t_BL=  367.851516230 min_r=3.000000000 display_err=1.67e-06 rad
+a= 0.00 dir= 0 d= 48.70 phases= 18.24329788 t_BL=  695.681093428 min_r=3.000000000 display_err=1.72e-06 rad
+a= 0.00 dir= 0 d=100.00 phases= 37.04309599 t_BL= 1309.464206943 min_r=3.000000000 display_err=1.6e-07 rad
+a= 0.00 dir=45 d=  6.00 phases=  2.59512357 t_BL=  184.793413530 min_r=3.002389103 display_err=6.43e-06 rad
+a= 0.00 dir=45 d=  7.25 phases=  3.05320764 t_BL=  199.749124825 min_r=3.000566087 display_err=1.58e-06 rad
+a= 0.00 dir=45 d=  8.50 phases=  3.51129234 t_BL=  214.704852513 min_r=3.000134215 display_err=5.51e-07 rad
+a= 0.00 dir=45 d= 14.00 phases=  5.52686523 t_BL=  280.510059531 min_r=3.000000239 display_err=5.95e-07 rad
+a= 0.00 dir=45 d= 21.30 phases=  8.20208017 t_BL=  367.851516230 min_r=3.000000000 display_err=1.67e-06 rad
+a= 0.00 dir=45 d= 48.70 phases= 18.24329788 t_BL=  695.681093428 min_r=3.000000000 display_err=1.72e-06 rad
+a= 0.00 dir=45 d=100.00 phases= 37.04309599 t_BL= 1309.464206943 min_r=3.000000000 display_err=1.6e-07 rad
+a= 0.46 dir= 0 d=  6.00 phases=  2.56961865 t_BL=  184.607536277 min_r=3.485340805 display_err=2.99e-06 rad
+a= 0.46 dir= 0 d=  7.25 phases=  3.02802313 t_BL=  199.724751327 min_r=3.483092769 display_err=5.39e-07 rad
+a= 0.46 dir= 0 d=  8.50 phases=  3.48642832 t_BL=  214.841958862 min_r=3.482560159 display_err=1.83e-06 rad
+a= 0.46 dir= 0 d= 14.00 phases=  5.50341137 t_BL=  281.358373862 min_r=3.482394928 display_err=6.16e-07 rad
+a= 0.46 dir= 0 d= 21.30 phases=  8.18049796 t_BL=  369.643921585 min_r=3.482394634 display_err=1.46e-06 rad
+a= 0.46 dir= 0 d= 48.70 phases= 18.22874081 t_BL=  701.016168918 min_r=3.482394634 display_err=1.76e-06 rad
+a= 0.46 dir= 0 d=100.00 phases= 37.04169183 t_BL= 1321.432422607 min_r=3.482394634 display_err=1.45e-06 rad
+a= 0.46 dir=45 d=  6.00 phases=  2.63992610 t_BL=  187.943639857 min_r=2.415511985 display_err=3.85e-06 rad
+a= 0.46 dir=45 d=  7.25 phases=  3.09867795 t_BL=  203.314578342 min_r=2.414183905 display_err=8.17e-07 rad
+a= 0.46 dir=45 d=  8.50 phases=  3.55743033 t_BL=  218.685430433 min_r=2.413869340 display_err=1.39e-06 rad
+a= 0.46 dir=45 d= 14.00 phases=  5.57594093 t_BL=  286.317755382 min_r=2.413771760 display_err=1.71e-06 rad
+a= 0.46 dir=45 d= 21.30 phases=  8.25505501 t_BL=  376.083856031 min_r=2.413771586 display_err=1.33e-06 rad
+a= 0.46 dir=45 d= 48.70 phases= 18.31090786 t_BL=  713.015234103 min_r=2.413771586 display_err=1.92e-06 rad
+a= 0.46 dir=45 d=100.00 phases= 37.13810680 t_BL= 1343.840468425 min_r=2.413771586 display_err=1.48e-06 rad
+a=-0.72 dir= 0 d=  6.00 phases=  2.69110908 t_BL=  195.226536255 min_r=1.984898558 display_err=6.54e-06 rad
+a=-0.72 dir= 0 d=  7.25 phases=  3.15162620 t_BL=  211.970369135 min_r=1.983919163 display_err=1.45e-06 rad
+a=-0.72 dir= 0 d=  8.50 phases=  3.61214371 t_BL=  228.713940916 min_r=1.983687243 display_err=1.53e-06 rad
+a=-0.72 dir= 0 d= 14.00 phases=  5.63842088 t_BL=  302.385433963 min_r=1.983615303 display_err=1.57e-06 rad
+a=-0.72 dir= 0 d= 21.30 phases=  8.32784331 t_BL=  400.165411823 min_r=1.983615175 display_err=6.59e-07 rad
+a=-0.72 dir= 0 d= 48.70 phases= 18.42238776 t_BL=  767.183404805 min_r=1.983615175 display_err=1.01e-06 rad
+a=-0.72 dir= 0 d=100.00 phases= 37.32202757 t_BL= 1454.337577111 min_r=1.983615175 display_err=1.78e-06 rad
+a=-0.72 dir=45 d=  6.00 phases=  2.55919143 t_BL=  184.957801053 min_r=3.730929338 display_err=3.49e-06 rad
+a=-0.72 dir=45 d=  7.25 phases=  3.01796124 t_BL=  200.248681360 min_r=3.728459636 display_err=1.95e-06 rad
+a=-0.72 dir=45 d=  8.50 phases=  3.47673180 t_BL=  215.539543313 min_r=3.727874487 display_err=4.16e-07 rad
+a=-0.72 dir=45 d= 14.00 phases=  5.49532250 t_BL=  282.820937859 min_r=3.727692955 display_err=9.33e-07 rad
+a=-0.72 dir=45 d= 21.30 phases=  8.17454288 t_BL=  372.122062148 min_r=3.727692632 display_err=1.45e-06 rad
+a=-0.72 dir=45 d= 48.70 phases= 18.23079471 t_BL=  707.304633793 min_r=3.727692631 display_err=3.94e-07 rad
+a=-0.72 dir=45 d=100.00 phases= 37.05874066 t_BL= 1334.855454043 min_r=3.727692631 display_err=1.45e-07 rad
+a= 0.72 dir= 0 d=  6.00 phases=  2.55919143 t_BL=  184.957801053 min_r=3.730929338 display_err=3.49e-06 rad
+a= 0.72 dir= 0 d=  7.25 phases=  3.01796124 t_BL=  200.248681360 min_r=3.728459636 display_err=1.95e-06 rad
+a= 0.72 dir= 0 d=  8.50 phases=  3.47673180 t_BL=  215.539543313 min_r=3.727874487 display_err=4.16e-07 rad
+a= 0.72 dir= 0 d= 14.00 phases=  5.49532250 t_BL=  282.820937859 min_r=3.727692955 display_err=9.33e-07 rad
+a= 0.72 dir= 0 d= 21.30 phases=  8.17454288 t_BL=  372.122062148 min_r=3.727692632 display_err=1.45e-06 rad
+a= 0.72 dir= 0 d= 48.70 phases= 18.23079471 t_BL=  707.304633793 min_r=3.727692631 display_err=3.94e-07 rad
+a= 0.72 dir= 0 d=100.00 phases= 37.05874066 t_BL= 1334.855454043 min_r=3.727692631 display_err=1.45e-07 rad
+a= 0.72 dir=45 d=  6.00 phases=  2.69110908 t_BL=  195.226536255 min_r=1.984898558 display_err=6.54e-06 rad
+a= 0.72 dir=45 d=  7.25 phases=  3.15162620 t_BL=  211.970369135 min_r=1.983919163 display_err=1.45e-06 rad
+a= 0.72 dir=45 d=  8.50 phases=  3.61214371 t_BL=  228.713940916 min_r=1.983687243 display_err=1.53e-06 rad
+a= 0.72 dir=45 d= 14.00 phases=  5.63842088 t_BL=  302.385433963 min_r=1.983615303 display_err=1.57e-06 rad
+a= 0.72 dir=45 d= 21.30 phases=  8.32784331 t_BL=  400.165411823 min_r=1.983615175 display_err=6.59e-07 rad
+a= 0.72 dir=45 d= 48.70 phases= 18.42238776 t_BL=  767.183404805 min_r=1.983615175 display_err=1.01e-06 rad
+a= 0.72 dir=45 d=100.00 phases= 37.32202757 t_BL= 1454.337577111 min_r=1.983615175 display_err=1.78e-06 rad
+a= 0.96 dir= 0 d=  6.00 phases=  2.55120943 t_BL=  185.432156195 min_r=3.944700015 display_err=3.62e-06 rad
+a= 0.96 dir= 0 d=  7.25 phases=  3.01038524 t_BL=  200.908849595 min_r=3.942034708 display_err=1.77e-06 rad
+a= 0.96 dir= 0 d=  8.50 phases=  3.46956183 t_BL=  216.385527120 min_r=3.941403195 display_err=1.46e-06 rad
+a= 0.96 dir= 0 d= 14.00 phases=  5.48993904 t_BL=  284.485574446 min_r=3.941207279 display_err=1.73e-06 rad
+a= 0.96 dir= 0 d= 21.30 phases=  8.17153062 t_BL=  374.873592713 min_r=3.941206930 display_err=7.44e-07 rad
+a= 0.96 dir= 0 d= 48.70 phases= 18.23668257 t_BL=  714.133596242 min_r=3.941206930 display_err=1.69e-06 rad
+a= 0.96 dir= 0 d=100.00 phases= 37.08129187 t_BL= 1349.319562492 min_r=3.941206930 display_err=9.78e-07 rad
+a= 0.96 dir=45 d=  6.00 phases=  2.85561969 t_BL=  247.192348968 min_r=1.348949463 display_err=1.29e-05 rad
+a= 0.96 dir=45 d=  7.25 phases=  3.32323212 t_BL=  275.415996244 min_r=1.348482429 display_err=1.42e-06 rad
+a= 0.96 dir=45 d=  8.50 phases=  3.79084453 t_BL=  303.640070906 min_r=1.348371950 display_err=1.66e-06 rad
+a= 0.96 dir=45 d= 14.00 phases=  5.84833910 t_BL=  427.820401339 min_r=1.348337690 display_err=1.53e-06 rad
+a= 0.96 dir=45 d= 21.30 phases=  8.57919554 t_BL=  592.649018003 min_r=1.348337629 display_err=2e-06 rad
+a= 0.96 dir=45 d= 48.70 phases= 18.82925942 t_BL= 1211.294660803 min_r=1.348337629 display_err=1.41e-06 rad
+a= 0.96 dir=45 d=100.00 phases= 38.02007246 t_BL= 2369.575083408 min_r=1.348337629 display_err=4.88e-07 rad
+a=-0.96 dir= 0 d=  6.00 phases=  2.85561969 t_BL=  247.192348968 min_r=1.348949463 display_err=1.29e-05 rad
+a=-0.96 dir= 0 d=  7.25 phases=  3.32323212 t_BL=  275.415996244 min_r=1.348482429 display_err=1.42e-06 rad
+a=-0.96 dir= 0 d=  8.50 phases=  3.79084453 t_BL=  303.640070906 min_r=1.348371950 display_err=1.66e-06 rad
+a=-0.96 dir= 0 d= 14.00 phases=  5.84833910 t_BL=  427.820401339 min_r=1.348337690 display_err=1.53e-06 rad
+a=-0.96 dir= 0 d= 21.30 phases=  8.57919554 t_BL=  592.649018003 min_r=1.348337629 display_err=2e-06 rad
+a=-0.96 dir= 0 d= 48.70 phases= 18.82925942 t_BL= 1211.294660803 min_r=1.348337629 display_err=1.41e-06 rad
+a=-0.96 dir= 0 d=100.00 phases= 38.02007246 t_BL= 2369.575083408 min_r=1.348337629 display_err=4.88e-07 rad
+a=-0.96 dir=45 d=  6.00 phases=  2.55120943 t_BL=  185.432156195 min_r=3.944700015 display_err=3.62e-06 rad
+a=-0.96 dir=45 d=  7.25 phases=  3.01038524 t_BL=  200.908849595 min_r=3.942034708 display_err=1.77e-06 rad
+a=-0.96 dir=45 d=  8.50 phases=  3.46956183 t_BL=  216.385527120 min_r=3.941403195 display_err=1.46e-06 rad
+a=-0.96 dir=45 d= 14.00 phases=  5.48993904 t_BL=  284.485574446 min_r=3.941207279 display_err=1.73e-06 rad
+a=-0.96 dir=45 d= 21.30 phases=  8.17153062 t_BL=  374.873592713 min_r=3.941206930 display_err=7.44e-07 rad
+a=-0.96 dir=45 d= 48.70 phases= 18.23668257 t_BL=  714.133596242 min_r=3.941206930 display_err=1.69e-06 rad
+a=-0.96 dir=45 d=100.00 phases= 37.08129187 t_BL= 1349.319562492 min_r=3.941206930 display_err=9.78e-07 rad
+3780 samples. At delta=1e-6 max vs Taylor ODE: direction=6.03446e-09 rad T=1.6565e-08 M turning radius=1.2386e-12 M
+Schwarzschild recurrence at delta<=1e-14: direction=9.07357e-14 rad T=1.89004e-12 M
+Display model vs regularized integral (at tabulated azimuths): max 3.95152e-05 rad time 8.24227e-05 M
+Ring checks: PASS, 564.72 ms

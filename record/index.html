@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; worker-src blob:; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; media-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>回信 · 一张有两种时间的唱片</title>
+<style>/*STYLE*/</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2305080b' stroke='%23ffc170' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='15' ry='4' transform='rotate(-31 16 16)' fill='none' stroke='%23fff7df' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="logo" viewBox="0 0 50 44"><circle cx="25" cy="22" r="14.5" stroke-width="2.3"/><ellipse cx="25" cy="22" rx="24" ry="6.2" transform="rotate(-23 25 22)" stroke-width="2.3"/><circle cx="37.5" cy="8" r="2.6" stroke="none" fill="currentColor"/></symbol>
+<symbol id="playI" viewBox="0 0 24 24"><path d="M6 3.8Q6 2 7.6 3L21 11Q22.6 12 21 13L7.6 21Q6 22 6 20.2Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="pauseI" viewBox="0 0 24 24"><path d="M7.1 4.8V19.2M16.9 4.8V19.2" stroke-width="4.5"/></symbol>
+<symbol id="skipI" viewBox="0 0 24 24"><path d="M6 5L16.5 12 6 19Z M19.5 5V19"/></symbol>
+<symbol id="downI" viewBox="0 0 24 24"><path d="M12 3V15M6.5 10L12 15.5 17.5 10M3 16V19Q3 21 5 21H19Q21 21 21 19V16"/></symbol>
+<symbol id="addI" viewBox="0 0 24 24"><path d="M10 18V5L20 3V16M10 9L20 7"/><ellipse cx="7" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></symbol>
+<symbol id="infoI" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><path d="M12 11V16M12 7.6v.2"/></symbol>
+<symbol id="backI" viewBox="0 0 24 24"><path d="M4 9Q5.7 4 12 4A8 8 0 1 1 5.2 16M4 3V9H10"/></symbol>
+<symbol id="pinI" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M1 12H7M17 12H23M12 1V7M12 17V23"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
+<symbol id="volI" viewBox="0 0 24 24"><path d="M3 9H6L12 4V20L6 15H3ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+<symbol id="muteI" viewBox="0 0 24 24"><path d="M3 9H6L12 4V20L6 15H3ZM16 9L22 15M22 9L16 15"/></symbol>
+<symbol id="closeI" viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></symbol>
+<symbol id="signalI" viewBox="0 0 24 24"><path d="M3 10V14M7.5 6V18M12 3V21M16.5 7V17M21 10V14"/></symbol>
+</defs>
+</svg>
+<div id="shell">
+<header><div class="brand"><svg><use href="#logo"/></svg><b>光锥</b><i></i><span>声音实验</span></div>
+<nav>
+<button id="import"><svg><use href="#addI"/></svg><span>换录音</span></button>
+<input hidden type="file" id="upload" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg,.aac">
+<button id="save" disabled><svg><use href="#downI"/></svg><span>导出 WAV</span></button>
+<button id="about" aria-label="实验说明" title="实验说明"><svg><use href="#infoI"/></svg></button>
+</nav></header>
+<main>
+  <section id="cover">
+    <div id="visual">
+      <div class="art"><img alt="" draggable="false" src="data:image/jpeg;base64,{{DISC}}"></div>
+      <canvas id="dial" tabindex="0" role="slider" aria-label="按接收时间定位" aria-valuemin="0" aria-valuenow="0"></canvas>
+      <div class="core"><span>频率比</span><div><strong id="ratio">0.6427</strong><small>×</small></div><em id="where">视界外</em></div>
+    </div>
+    <div class="copy">
+      <div class="overline"><i></i>RETURN SIGNAL</div>
+      <h1>回信</h1>
+      <p class="narrative" id="narrative">母船发来一段 24 秒的音乐。<br>最后 <b>6.471 秒</b>，你已经在视界内。</p>
+      <div class="transport">
+        <button id="play"><svg><use href="#playI"/></svg><span>播放回信</span></button>
+        <button id="jump"><svg><use href="#skipI"/></svg><span>从视界前听</span></button>
+      </div>
+      <div id="massZone">
+        <div class="row"><label for="mass">黑洞质量</label><span><b id="massText">100</b> 万太阳质量</span></div>
+        <div class="rail"><input id="mass" type="range" min="0" max="10000" step="1" aria-label="黑洞质量"><i id="targetMark"></i></div>
+        <div class="row choices">
+          <button id="match"><svg><use href="#pinI"/></svg>让第一声落在视界</button>
+          <button id="reset"><svg><use href="#backI"/></svg>影片原值</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="traces" aria-label="同一信号的两条时间轴">
+    <div class="channels">
+      <button id="ship" class="channel" aria-pressed="false" title="听原声，快捷键 A"><i>A</i><div>母船原声<span><b id="timeA">00.000</b> / <em id="lenA">24.000</em> s</span></div></button>
+      <button id="fall" class="channel" aria-pressed="true" title="听接收声，快捷键 B"><i>B</i><div>下落接收<span><b id="timeB">00.000</b> / <em id="lenB">42.469</em> s</span></div></button>
+    </div>
+    <div class="scope">
+      <canvas id="wave" tabindex="0" role="slider" aria-label="上下轨分别按母船时间和接收时间定位" aria-valuemin="0" aria-valuenow="0"></canvas>
+      <div id="building" aria-live="polite">正在计算接收声…</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="track"><svg><use href="#signalI"/></svg><span id="name">回信 · 原创旋律</span><button id="restore" hidden>换回原曲</button></div>
+  <span class="hint"><span class="desktop">按 A / B 切换听感　·　</span>拖动波形定位<span class="desktop">　·　空格播放</span></span>
+  <div class="volume"><button id="mute" aria-label="静音"><svg><use href="#volI"/></svg></button><input aria-label="播放音量" type="range" id="volume" min="0" max="100" value="58"></div>
+</footer>
+</div>
+<div id="drop" hidden>松开文件，换成你的录音</div>
+<div id="notice" hidden role="status" aria-live="polite"></div>
+<dialog id="guide">
+  <div class="row"><span class="overline">LIGHTCONE　/　01</span><button id="close" aria-label="关闭"><svg><use href="#closeI"/></svg></button></div>
+  <h2>同一个音，两只钟</h2>
+  <p>静止的母船用无线电发来音乐。你从无穷远处的静止状态径向自由下落。两条波形之间的细线连着同一段声音，线越斜，两只钟在各自进度条上的位置就差得越远。橙色区域标出在视界内收到的部分。</p>
+  <p>按 <b>A</b> 听母船原声，按 <b>B</b> 听下落者收到的声音。切换时会对准同一个发射时刻。拖动任一波形或右侧唱盘可以定位，左右键前后移动一秒。唱盘中央显示瞬时频率比。声音变低时，音符也变长。</p>
+  <h3>改变质量时，什么保持不变？</h3>
+  <p>设 <i>M</i> 为黑洞引力半径 GM/c²。母船静止于 80 M，视界在 2 M，最后一个采样固定在 0.12 M 收到。为比较不同质量，程序反推第一声到达的半径。质量不断增大时，整段信号都可以在视界内被接到。信号只能向内传入，下落者无法从里面给母船回信。</p>
+  <p class="math">f 收 / f 发 = √(1 − 2/80) / (1 + √(2 M/r))</p>
+  <p>使用理想化 Schwarzschild 时空和径向入射的光信号。逐采样计算发射时刻，用 24 点窗化 sinc 重建 48 kHz 立体声。唱盘封面是《光锥》渲染的吸积盘插图，外圈指针按接收时间走。这里不模拟潮汐、信号损耗或接收设备。</p>
+  <h3>换成自己的声音</h3>
+  <p>选取或拖入本地录音。取开头最多 30 秒，至少 0.25 秒。支持的格式取决于浏览器，建议 WAV 或 MP3。工作全部在本机完成。导出的 WAV 只含接收信号，没有电影片头片尾，音量旋钮仅影响试听。</p>
+  <p class="credit">星空底图源自 NASA/Goddard Space Flight Center Scientific Visualization Studio · Deep Star Maps 2020。音乐、渲染、程序和实验设计由光锥项目制作。</p>
+</dialog>
+<script id="source" type="application/octet-stream">{{PCM}}</script>
+<script>
+"use strict";
+/*CLOCKS*/
+/*SCRIPT*/
+</script>
+</body>
+</html>

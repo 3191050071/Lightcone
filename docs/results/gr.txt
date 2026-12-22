@@ -1,0 +1,17 @@
+Schwarzschild: max |angle - Synge| 3.3307e-16 rad, radial |T-T0| 2.3293e-10 M
+Kerr equator: max |lambda-lambda0| 7.1054e-15 M, |r_ph-r0| 4.6629e-15 M
+1200 randomized rays, impact offsets 1e-6 to 1. ODE misclass 0, polynomial misclass 0
+max |dU^2-R| initial 9.992e-16, invariants 9.841e-12, delta T 3.226e-09, delta sky 7.968e-10
+critical +1e-0   r_min=8.606445788 turns=0.512844 t=116.47960 dT/dphi=36.14803159 drift=7.8e-16
+critical +1e-1   r_min=4.049346715 turns=0.789623 t=128.58812 dT/dphi=6.96271645 drift=8.9e-16
+critical +1e-2   r_min=3.266802252 turns=1.135505 t=140.29488 dT/dphi=5.38677363 drift=1.1e-15
+critical +1e-3   r_min=3.078502809 turns=1.498953 t=152.20526 dT/dphi=5.21559075 drift=1.8e-15
+critical +1e-4   r_min=3.024260454 turns=1.865029 t=164.16155 dT/dphi=5.19810186 drift=2.4e-15
+critical +1e-5   r_min=3.007616123 turns=2.231449 t=176.12502 dT/dphi=5.19634744 drift=1.3e-15
+critical +1e-6   r_min=3.002402882 turns=2.597911 t=188.08946 dT/dphi=5.19617193 drift=2e-15
+critical +1e-7   r_min=3.000759304 turns=2.964378 t=200.05403 dT/dphi=5.19615437 drift=2.9e-15
+critical +1e-8   r_min=3.000240058 turns=3.330846 t=212.01861 dT/dphi=5.19615262 drift=2.4e-15
+critical +1e-9   r_min=3.000075907 turns=3.697314 t=223.98319 dT/dphi=5.19615244 drift=2e-15
+critical +1e-10   r_min=3.000024003 turns=4.063781 t=235.94776 dT/dphi=5.19615242 drift=1.6e-15
+critical +1e-11   r_min=3.000007590 turns=4.430257 t=247.91260 dT/dphi=5.19615242 drift=2.2e-15
+Physics checks: PASS, 96.26 ms

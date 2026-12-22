@@ -1,0 +1,11 @@
+Frames 6240 duration 104.0 read rc 0
+000-012 s   avg 63.2   delta p50 1.04  p99 6.31  max 6.37 @ 10.950 s
+012-024 s   avg 37.6   delta p50 1.19  p99 1.52  max 3.36 @ 20.183 s
+024-038 s   avg 16.9   delta p50 0.31  p99 1.03  max 1.06 @ 35.117 s
+038-057 s   avg 10.5   delta p50 0.12  p99 0.62  max 0.87 @ 38.617 s
+057-068 s   avg 30.0   delta p50 0.20  p99 1.48  max 1.98 @ 57.283 s
+068-075 s   avg 26.3   delta p50 0.39  p99 1.23  max 1.51 @ 74.700 s
+075-078 s   avg 25.1   delta p50 2.14  p99 3.43  max 3.49 @ 76.617 s
+078-092 s   avg 32.5   delta p50 1.25  p99 7.96  max 8.04 @ 88.500 s
+092-104 s   avg 58.0   delta p50 1.75  p99 2.66  max 2.68 @ 95.050 s
+MOVIE_OK

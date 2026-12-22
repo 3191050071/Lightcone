@@ -1,0 +1,2 @@
+496320 stereo samples, waveOut mixer max error vs source (16-bit code) 1
+Muted while held. AUDIO_OK

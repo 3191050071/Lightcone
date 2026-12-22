@@ -1,0 +1,33 @@
+#pragma code_page(65001)
+#include <winres.h>
+201 RCDATA "data\\sky.lc"
+202 RCDATA "data\\letter.pcm"
+#ifdef LC_ICON
+101 ICON "data\\lightcone.ico"
+#endif
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404b0"
+  BEGIN
+   VALUE "FileDescription", "光锥 · Kerr 黑洞光线追踪器"
+   VALUE "InternalName", "Lightcone"
+   VALUE "OriginalFilename", "Lightcone.exe"
+   VALUE "ProductName", "光锥 · LIGHTCONE"
+   VALUE "ProductVersion", "1.0"
+   VALUE "FileVersion", "1.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
